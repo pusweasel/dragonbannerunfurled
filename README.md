@@ -1,4 +1,4 @@
-Dragon Banner Unfurled
+# Dragon Banner Unfurled
 
 Dragon Banner Unfurled is a single-player campaign mod for Mount & Blade II: Bannerlord 1.5.7. It lets you collect tassels for the assembled Dragon Banner, choose up to three, and apply their banner effects to the formation carrying the active Dragon Banner.
 

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                Sprite="BlankWhiteSquare_9" Color="#000000A8" />
+
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1120" SuggestedHeight="900"
+                HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="StdAssets\Popup\canvas">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                    Sprite="frame_9" ExtendLeft="14" ExtendTop="14" ExtendRight="14" ExtendBottom="14"
+                    IsEnabled="false" />
+
+            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48"
+                        HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="26"
+                        Brush.FontSize="34" Brush.FontColor="#F4E1C4FF"
+                        Brush.TextHorizontalAlignment="Center" Text="THE DRAGON BANNER" />
+
+            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34"
+                        HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="78"
+                        Brush.FontSize="19" Brush.FontColor="#C8B898FF"
+                        Brush.TextHorizontalAlignment="Center"
+                        Text="Select one to three owned tassels. Their effects stack." />
+
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="500" SuggestedHeight="28"
+                        HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="68" MarginTop="126"
+                        Brush.FontSize="18" Brush.FontColor="#D8B040FF" Text="@TierText" />
+
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="360" SuggestedHeight="28"
+                        HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="68" MarginTop="126"
+                        Brush.FontSize="18" Brush.FontColor="#F4E1C4FF"
+                        Brush.TextHorizontalAlignment="Right" Text="@SelectionCountText" />
+
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                    MarginTop="176" MarginBottom="112" MarginLeft="58" MarginRight="58"
+                    Brush="Popup.Inner.Bg">
+              <Children>
+                <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                 AutoHideScrollBars="true"
+                                 ClipRect="TasselsClipRect" InnerPanel="TasselsClipRect\TasselList"
+                                 VerticalScrollbar="..\TasselsScrollbar">
+                  <Children>
+                    <Widget Id="TasselsClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                            MarginRight="20" ClipContents="true">
+                      <Children>
+                        <ListPanel Id="TasselList" DataSource="{Tassels}"
+                                   WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren"
+                                   StackLayout.LayoutMethod="VerticalTopToBottom">
+                          <ItemTemplate>
+                            <ButtonWidget DoNotPassEventsToChildren="true" Command.Click="ExecuteToggle"
+                                          IsSelected="@IsSelected" UpdateChildrenStates="true"
+                                          WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="88"
+                                          MarginTop="4" MarginLeft="5" MarginRight="5" Brush="ButtonBrush1">
+                              <Children>
+                                <TextWidget DoNotAcceptEvents="true"
+                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                            HorizontalAlignment="Left" VerticalAlignment="Top"
+                                            MarginLeft="18" MarginTop="7" MarginRight="150"
+                                            Brush.FontSize="21" Brush.FontColor="#F4E1C4FF" Text="@DisplayName" />
+                                <TextWidget DoNotAcceptEvents="true"
+                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                            HorizontalAlignment="Left" VerticalAlignment="Top"
+                                            MarginLeft="18" MarginTop="35" MarginRight="150"
+                                            Brush.FontSize="16" Brush.FontColor="#C8B898FF" Text="@Description" />
+                                <TextWidget DoNotAcceptEvents="true"
+                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                            HorizontalAlignment="Left" VerticalAlignment="Top"
+                                            MarginLeft="18" MarginTop="59" MarginRight="150"
+                                            Brush.FontSize="16" Brush.FontColor="#D8B040FF" Text="@EffectText" />
+                                <TextWidget DoNotAcceptEvents="true"
+                                            WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="124"
+                                            HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="14"
+                                            Brush.FontSize="17" Brush.FontColor="#F4E1C4FF"
+                                            Brush.TextHorizontalAlignment="Center" Text="@SelectionLabel" />
+                              </Children>
+                            </ButtonWidget>
+                          </ItemTemplate>
+                        </ListPanel>
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ScrollablePanel>
+
+                <ScrollbarWidget Id="TasselsScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent"
+                                 SuggestedWidth="10" HorizontalAlignment="Right" VerticalAlignment="Top"
+                                 MarginTop="6" MarginBottom="6" MarginRight="2"
+                                 AlignmentAxis="Vertical" Handle="TasselsScrollbarHandle"
+                                 MaxValue="100" MinValue="0">
+                  <Children>
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4"
+                            HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9"
+                            Color="#5A4033FF" AlphaFactor="0.4" />
+                    <ImageWidget Id="TasselsScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                 SuggestedHeight="48" SuggestedWidth="10"
+                                 HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" />
+                  </Children>
+                </ScrollbarWidget>
+              </Children>
+            </Widget>
+
+            <ButtonWidget DoNotPassEventsToChildren="true" Command.Click="ExecuteCancel"
+                          Brush="Popup.Cancel.Button"
+                          WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="50"
+                          HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="68" MarginBottom="28">
+              <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                            Brush="Popup.Button.Text" Brush.FontSize="18"
+                            Brush.TextHorizontalAlignment="Center" Text="Cancel" />
+              </Children>
+            </ButtonWidget>
+
+            <ButtonWidget DoNotPassEventsToChildren="true" Command.Click="ExecuteApply" IsEnabled="@CanApply"
+                          Brush="Popup.Done.Button"
+                          WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="320" SuggestedHeight="50"
+                          HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="68" MarginBottom="28">
+              <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                            Brush="Popup.Button.Text" Brush.FontSize="18"
+                            Brush.TextHorizontalAlignment="Center" Text="Attach Selected Tassels" />
+              </Children>
+            </ButtonWidget>
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

@@ -1,0 +1,7 @@
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\bin\Win64_Shipping_Client\DragonBannerUnfurled.dll
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\bin\Win64_Shipping_Client\DragonBannerUnfurled.pdb
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\Source\obj\Release\DragonBannerUnfurled.csproj.AssemblyReference.cache
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\Source\obj\Release\DragonBannerUnfurled.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\Source\obj\Release\DragonBannerUnfurled.csproj.CoreCompileInputs.cache
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\Source\obj\Release\DragonBannerUnfurled.dll
+C:\Users\Kirk\Desktop\DragonBannerUnfurled\Source\obj\Release\DragonBannerUnfurled.pdb

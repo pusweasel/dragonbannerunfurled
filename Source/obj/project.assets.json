@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETFramework,Version=v4.7.2": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    ".NETFramework,Version=v4.7.2": []
+  },
+  "packageFolders": {
+    "C:\\Users\\Kirk\\Documents\\Codex\\2026-12-02\\le\\work\\dotnet-home\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Kirk\\Desktop\\DragonBannerUnfurled\\Source\\DragonBannerUnfurled.csproj",
+      "projectName": "DragonBannerUnfurled",
+      "projectPath": "C:\\Users\\Kirk\\Desktop\\DragonBannerUnfurled\\Source\\DragonBannerUnfurled.csproj",
+      "packagesPath": "C:\\Users\\Kirk\\Documents\\Codex\\2026-12-02\\le\\work\\dotnet-home\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Kirk\\Desktop\\DragonBannerUnfurled\\Source\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\Kirk\\Desktop\\DragonBannerUnfurled\\NuGet.Config",
+        "C:\\Users\\Kirk\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net472"
+      ],
+      "frameworks": {
+        "net472": {
+          "targetAlias": "net472",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net472": {
+        "targetAlias": "net472",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

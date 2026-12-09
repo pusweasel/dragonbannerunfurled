@@ -1,0 +1,27 @@
+<Module>
+  <Name value="Dragon Banner Unfurled" />
+  <Id value="DragonBannerUnfurled" />
+  <Version value="v1.0.0" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <ModuleType value="Community" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="StoryMode" />
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Bannerlord.MBOptionScreen" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="Dragon Banner Unfurled" />
+      <DLLName value="DragonBannerUnfurled.dll" />
+      <SubModuleClassType value="DragonBannerUnfurled.DragonBannerSubModule" />
+      <Tags><Tag key="DedicatedServerType" value="none" /></Tags>
+    </SubModule>
+  </SubModules>
+</Module>
+
