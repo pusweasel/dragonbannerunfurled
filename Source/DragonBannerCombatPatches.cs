@@ -261,11 +261,11 @@ namespace DragonBannerUnfurled
             if (bonus == 0f)
                 return;
 
+            // The first tuple value is morale loss and the second is morale gained.
+            // DecreasedMoraleShock must reduce the loss for the banner's formation
+            // on either battle side; scaling morale gained would penalize defenders.
             float multiplier = Math.Max(0f, 1f + bonus);
-            if (__0.Team.Side == BattleSideEnum.Attacker)
-                __result = new ValueTuple<float, float>(__result.Item1 * multiplier, __result.Item2);
-            else if (__0.Team.Side == BattleSideEnum.Defender)
-                __result = new ValueTuple<float, float>(__result.Item1, __result.Item2 * multiplier);
+            __result = new ValueTuple<float, float>(__result.Item1 * multiplier, __result.Item2);
         }
     }
 }

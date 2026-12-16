@@ -1,7 +1,7 @@
 <Module>
   <Name value="Dragon Banner Unfurled" />
   <Id value="DragonBannerUnfurled" />
-  <Version value="v1.0.0" />
+  <Version value="v1.1.0" />
   <DefaultModule value="false" />
   <ModuleCategory value="Singleplayer" />
   <ModuleType value="Community" />
